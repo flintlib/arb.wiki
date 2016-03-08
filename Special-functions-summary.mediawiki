@@ -1,0 +1,33 @@
+==Legend==
+* A available
+* (A) implicitly available (trivial conversion from another function)
+* P partial implementation, missing major optimizations or not supporting the whole domain
+* X not available
+* - not applicable
+
+==Elementary functions==
+
+{|
+! Function
+! RR
+! CC
+! RRx
+! CCx
+! Notes
+|-
+| exp
+| A
+| A
+| A
+| A
+|
+|}
+
+==Combinatorial and integer sequence functions==
+
+==Hypergeometric functions==
+
+==Elliptic functions and modular forms==
+
+==Zeta, Dirichlet L-functions, and polylogarithms==
+
