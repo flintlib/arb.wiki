@@ -343,15 +343,15 @@ Long-term, it would be nice to support most of the functions known to mpmath, Pa
 | Airy function Ai
 | (A)
 | A
-| X
-| X
-| Series expansion is easy to compute using recurrence relations, but no interface for this yet.
+| (A)
+| A
+| 
 |-
 | Airy function Bi
 | (A)
 | A
-| X
-| X
+| (A)
+| A
 | Series expansion is easy to compute using recurrence relations, but no interface for this yet.
 |-
 | Scorer function Gi
