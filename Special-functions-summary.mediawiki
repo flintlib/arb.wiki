@@ -123,7 +123,7 @@ Long-term, it would be nice to support most of the functions known to mpmath, Pa
 | (A)
 | (A)
 | (A)
-| A
+| (A)
 | Trivial via gamma function
 |-
 | Bernoulli numbers
