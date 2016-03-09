@@ -352,7 +352,7 @@ Long-term, it would be nice to support most of the functions known to mpmath, Pa
 | A
 | (A)
 | A
-| Series expansion is easy to compute using recurrence relations, but no interface for this yet.
+| 
 |-
 | Scorer function Gi
 | X
