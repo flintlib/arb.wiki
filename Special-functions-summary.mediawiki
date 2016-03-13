@@ -483,9 +483,9 @@ Long-term, it would be nice to support most of the functions known to mpmath, Pa
 | Exponential integral Ei
 | (A)
 | A
-| X
-| X
-| Derivatives are easy to compute, but no interface for this yet
+| (A)
+| A
+| 
 |-
 | Generalized exponential integral E
 | (A)
@@ -497,37 +497,37 @@ Long-term, it would be nice to support most of the functions known to mpmath, Pa
 | Sine integral Si
 | (A)
 | A
-| X
-| X
-| Derivatives are easy to compute, but no interface for this yet
+| (A)
+| A
+| 
 |-
 | Cosine integral Ci
 | (A)
 | A
-| X
-| X
-| Derivatives are easy to compute, but no interface for this yet
+| (A)
+| A
+| 
 |-
 | Hyperbolic sine integral Si
 | (A)
 | A
-| X
-| X
-| Derivatives are easy to compute, but no interface for this yet
+| (A)
+| A
+|
 |-
 | Hyperbolic cosine integral Ci
 | (A)
 | A
-| X
-| X
-| Derivatives are easy to compute, but no interface for this yet
+| (A)
+| A
+| 
 |-
 | Logarithmic integral Li
 | (A)
 | A
-| X
-| X
-| Derivatives are easy to compute, but no interface for this yet
+| (A)
+| A
+| 
 |-
 | Chebyshev function T
 | (A)
