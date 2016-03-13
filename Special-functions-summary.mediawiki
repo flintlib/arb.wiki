@@ -253,14 +253,14 @@ Long-term, it would be nice to support most of the functions known to mpmath, Pa
 | (A)
 | A
 | (A)
-| (A)
+| A
 |
 |-
 | Imaginary error function
 | (A)
 | A
 | (A)
-| (A)
+| A
 |
 |-
 | Bessel function J
